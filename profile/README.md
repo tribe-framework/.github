@@ -1,21 +1,29 @@
 # Tribe Framework
 
-Tribe is a collaborative framework designed for rapid, scalable web development. It is designed to handle millions of users from launch.
+Tribe is a collaborative framework for rapid, scalable web development — built to handle millions of users from day one, with 100% backward compatibility since November 2017.
 
-## How It Works
+→ **[tribe-framework.org](https://tribe-framework.org)**
 
-Tribe consists of three core components working together:
+---
 
-35 Integrated Repositories - Our complete development ecosystem, available at https://github.com/tribe-framework. Each repository serves a specific function, from UI components to deployment tools, all designed to work seamlessly together.
+## Repositories
 
-Junction - Our no-code backend service, developed and refined over 7+ years. This PHP-based platform automatically deploys as independent Docker containers, handling everything from database management to API generation without manual configuration. The cloud version of Junction can be accessed from https://junction.express and the open source version from https://github.com/tribe-framework/junction.
+All public repositories are at [github.com/tribe-framework](https://github.com/tribe-framework).
 
-Ember - Our frontend stack of choice, that we integrate with Tribe to create complete web applications. We also provide native wrappers for iOS, Android, and desktop deployment. To learn more about EmberJS visit https://emberjs.com. To use Tribe within Ember head to https://www.npmjs.com/package/ember-tribe.
+| Repository | Description |
+|---|---|
+| [tribe](https://github.com/tribe-framework/tribe) | Docker installer — gets the full stack running in two commands |
+| [tribe-core](https://github.com/tribe-framework/tribe-core) | PHP headless CMS — the backend engine |
+| [junction](https://github.com/tribe-framework/junction) | Official CMS for Tribe — self-hosted or via [junction.express](https://junction.express) |
+| [types.json](https://github.com/tribe-framework/types.json) | Blueprint format — defines database structure, API endpoints, and admin UI for Junction |
+| [ember-tribe](https://github.com/tribe-framework/ember-tribe) | EmberJS addon connecting frontend to Tribe API |
+| [tribe-website](https://github.com/tribe-framework/tribe-website) | Source code for [tribe-framework.org](https://tribe-framework.org) |
+| [flame](https://github.com/tribe-framework/flame) | Barebones folder structure Tribe is built on |
 
-## Built for Change
+---
 
-Tribe evolves continuously with the technology landscape. As new frameworks, tools, and best practices emerge, we update our repositories to incorporate the latest advances while maintaining compatibility across all components. We have a proven track record of maintaining 100% backward compatibility since our inception in Nov 2017.
+## License
 
-This living framework allows us to build production-ready applications that scale immediately while dramatically reducing development time.
+Every Tribe repository is published under the [Watermelon License](https://github.com/tribe-framework/tribe/blob/master/LICENSE-WATERMELON.md) 🍉 and [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
 
-![Project Process Map](https://7ftb4rcnt.tribe.junction.express/uploads/2025/07-July/03-Thu/xl/Wildfire-Project-Process_68662ec0dc0e1.jpg)
+The Watermelon License is a copyleft license rooted in a simple conviction: the architectures of technology are not neutral. Systems built without awareness of power reproduce and entrench the interests of those who already hold it. By using any Tribe repository, you commit to building in ways that do not enable surveillance, occupation, displacement, or the suppression of communities by those in power.
