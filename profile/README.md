@@ -1,6 +1,6 @@
 # Tribe Framework
 
-Tribe is a collaborative framework for rapid, scalable web development — built to handle millions of users from day one, with 100% backward compatibility since November 2017.
+Tribe is an open source framework built by its community, Wildfire, active since mid-2017 and still driving its development and adoption.
 
 → **[tribe-framework.org](https://tribe-framework.org)**
 
@@ -14,7 +14,7 @@ All public repositories are at [github.com/tribe-framework](https://github.com/t
 |---|---|
 | [tribe](https://github.com/tribe-framework/tribe) | Docker installer — gets the full stack running in two commands |
 | [tribe-core](https://github.com/tribe-framework/tribe-core) | PHP headless CMS — the backend engine |
-| [junction](https://github.com/tribe-framework/junction) | Official CMS for Tribe — self-hosted or via [junction.express](https://junction.express) |
+| [junction](https://github.com/tribe-framework/junction) | Junction, Tribe's CMS — self-hosted or via [junction.express](https://junction.express) |
 | [types.json](https://github.com/tribe-framework/types.json) | Blueprint format — defines database structure, API endpoints, and admin UI for Junction |
 | [ember-tribe](https://github.com/tribe-framework/ember-tribe) | EmberJS addon connecting frontend to Tribe API |
 | [tribe-website](https://github.com/tribe-framework/tribe-website) | Source code for [tribe-framework.org](https://tribe-framework.org) |
@@ -22,8 +22,14 @@ All public repositories are at [github.com/tribe-framework](https://github.com/t
 
 ---
 
+## Trademarks
+
+Postcode Solutions Private Limited (India) holds the trademark licenses for Junction and Wildfire.
+
+---
+
 ## License
 
-Every Tribe repository is published under the [Watermelon License](https://github.com/tribe-framework/tribe/blob/master/LICENSE-WATERMELON.md) 🍉 and [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
+Every Tribe repository is published under [Creative Commons](https://creativecommons.org/), [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html), and the [Watermelon License](https://github.com/tribe-framework/tribe/blob/master/LICENSE-WATERMELON.md) 🍉.
 
 The Watermelon License is a copyleft license rooted in a simple conviction: the architectures of technology are not neutral. Systems built without awareness of power reproduce and entrench the interests of those who already hold it. By using any Tribe repository, you commit to building in ways that do not enable surveillance, occupation, displacement, or the suppression of communities by those in power.
