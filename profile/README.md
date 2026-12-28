@@ -14,7 +14,7 @@ All public repositories are at [github.com/tribe-framework](https://github.com/t
 |---|---|
 | [tribe](https://github.com/tribe-framework/tribe) | Docker installer — gets the full stack running in two commands |
 | [tribe-core](https://github.com/tribe-framework/tribe-core) | PHP headless CMS — the backend engine |
-| [junction](https://github.com/tribe-framework/junction) | Junction, Tribe's CMS — self-hosted or via [junction.express](https://junction.express) |
+| [junction](https://github.com/tribe-framework/junction) | Junction, Tribe's CMS |
 | [types.json](https://github.com/tribe-framework/types.json) | Blueprint format — defines database structure, API endpoints, and admin UI for Junction |
 | [ember-tribe](https://github.com/tribe-framework/ember-tribe) | EmberJS addon connecting frontend to Tribe API |
 | [flame](https://github.com/tribe-framework/flame) | Barebones folder structure Tribe is built on |
